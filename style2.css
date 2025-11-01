@@ -1,0 +1,34 @@
+.flex2:hover{
+    background-color: rgb(253, 185, 21);
+    color: rgb(34, 64, 147);
+}
+.rap:hover{
+    background-color: rgb(34, 64, 147);
+    color: white;
+}
+.b:hover{
+    border-color: rgb(34, 64, 147);
+}
+.lip:hover{
+    background-color: rgb(34, 64, 147);
+    color: white;
+    border-color: white;
+}
+.lop:hover{
+    background-color: rgb(253, 185, 21);
+    color: rgb(34, 64, 147);
+    border-color: rgb(34, 64, 147);
+}
+.mat:hover{
+    background-color: rgb(34, 64, 147);
+    color: white;
+}
+.z:hover{
+    background-color: rgb(34, 64, 147);
+    color: white;
+}
+.r:hover{
+    background-color: rgb(253, 185, 21);
+    color: rgb(34, 64, 147);
+    border-color: rgb(34, 64, 147);
+}
